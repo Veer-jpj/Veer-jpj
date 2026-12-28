@@ -1,6 +1,6 @@
 <img src="banner.jpg" alt="Banner" width="100%" />
 
-### Veer Prajapati
+### `$ whoami` → Veer Prajapati
 **Developer & Student** • Python | AI Tools | Frontend
 
 > *"Don't think, build."*
