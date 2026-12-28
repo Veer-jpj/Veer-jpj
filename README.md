@@ -8,7 +8,7 @@
 ---
 
 ### Socials
-- **Email:** veerpraapati926@gmail.com
+- **Email:** veerprajapati926@gmail.com
 - **LinkedIn:** [https://linkedin.com](https://linkedin.com)
 
 ---
