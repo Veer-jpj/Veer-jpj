@@ -1,9 +1,7 @@
 <img src="banner.jpg" alt="Banner" width="100%" />
 
-```bash
-\$ whoami
-Veer Prajapati — Developer & Student (Python | AI Tools | Frontend)
-```
+### `$ whoami` → Veer Prajapati
+**Developer & Student** • Python | AI Tools | Frontend
 
 > *"Don't think, build."*
 
